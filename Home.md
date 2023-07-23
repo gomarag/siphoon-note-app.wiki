@@ -1,17 +1,16 @@
 # Intro
+
+> **프로젝트명** : `Siphoon Note`
+> 
+ 
+
+> **배포 링크 : [](http://dev-diary-bucket.s3-website.ap-northeast-2.amazonaws.com/)**[Siphoon Note로 접속하기](https://www.siphoon-note.app/)
+> 
+
+> **십분노트 소개** : 브라우저에 심플하게 딱 10분만! 글을 써 보는 거 어때요? 당신의 10분을 아카이브 합니다
+>
 ![10분노트](https://user-images.githubusercontent.com/86139013/162714765-73de6de2-da64-4202-a572-51430eac1273.gif)
 
-> ✏️ **프로젝트명** : `Siphoon Note`
-> 
-
-> 📔️ **프로젝트 형태** :부트캠프 파이널 프로젝트
-> 
-
-> 🌐 **배포 링크 : [📝️](http://dev-diary-bucket.s3-website.ap-northeast-2.amazonaws.com/)**[Siphoon Note로 접속하기](https://www.siphoon-note.app/)
-> 
-
-> 👀️ ** 십분노트 소개** : 브라우저에 심플하게 딱 10분만! 글을 써 보는 거 어때요? 당신의 10분을 아카이브 합니다
->
 
 # 📝️Siphoon Note 기능 소개
 
@@ -28,7 +27,7 @@
 👀️ 노트의 글감을 관리하는 **태그 기능**을 제공해요!
 
 # 🌝 만든 사람들
-| 이름(깃헙링크) | Position & Role|
+| 이름(깃헙링크) | Position |
 | ------- | ----- |
 | [안가람](https://github.com/gomarag) | 💻 Back-end |
 | [이종열](https://github.com/jongyeol12) | 💻 Front-end |
